@@ -22,3 +22,7 @@ dist/
 .DS_Store
 EOF
 
+
+# Secrets
+*_accessKeys.csv
+.aws/
